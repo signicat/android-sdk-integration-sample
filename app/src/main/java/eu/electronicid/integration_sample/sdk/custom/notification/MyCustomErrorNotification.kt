@@ -11,7 +11,6 @@ import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions
 import com.bumptech.glide.request.target.Target
 import eu.electronicid.integration_sample.databinding.FragmentMyCustomErrorNotificationBinding
 import eu.electronicid.sdk.base.ui.notification.customizable.CustomNotificationErrorFragment
-import eu.electronicid.sdk.domain.model.videoid.event.notification.classification.NotificationErrorType
 
 class MyCustomErrorNotification : CustomNotificationErrorFragment() {
     private var _binding: FragmentMyCustomErrorNotificationBinding? = null
@@ -29,9 +28,7 @@ class MyCustomErrorNotification : CustomNotificationErrorFragment() {
     override fun onActivityCreated(savedInstanceState: Bundle?) {
         super.onActivityCreated(savedInstanceState)
 
-        binding.text.text = when (notificationData.type) {
-            NotificationErrorType.NONE -> "Notificacion de error"
-        }
+        binding.text.text = "Notificacion de error"
 
         notificationData.title?.run {
             binding.title.visibility = View.VISIBLE

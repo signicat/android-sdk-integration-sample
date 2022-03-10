@@ -11,7 +11,6 @@ import com.bumptech.glide.Glide
 import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions
 import com.bumptech.glide.request.target.Target
 import eu.electronicid.sdk.base.ui.notification.customizable.CustomNotificationWarningFragment
-import eu.electronicid.sdk.domain.model.videoid.event.notification.classification.NotificationWarningType
 
 class MyCustomWarningNotification : CustomNotificationWarningFragment() {
     private var _binding: FragmentMyCustomWarningNotificationBinding? = null
@@ -29,9 +28,7 @@ class MyCustomWarningNotification : CustomNotificationWarningFragment() {
     override fun onActivityCreated(savedInstanceState: Bundle?) {
         super.onActivityCreated(savedInstanceState)
 
-        binding.text.text = when (notificationData.type) {
-            NotificationWarningType.NONE -> "Notificacion warning"
-        }
+        binding.text.text = "Notificacion warning"
 
         binding.title.text =  notificationData.title
 
