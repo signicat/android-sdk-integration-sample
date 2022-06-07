@@ -30,7 +30,8 @@
 -keep class eu.electronicid.sdk.h264encoder.X264Encoder { *; }
 -keep class eu.electronicid.sdk.yuvutils.YuvUtils { *; }
 -keep class eu.electronicid.sdk.videoid.model.** { *; }
--keep class eu.electronicid.sdk.videoid.control.model.* { *; }
+-keep class eu.electronicid.sdk.videoid.control.model.** { *; }
+-keep class eu.electronicid.sdk.videoid.control.communication.** { *; }
 -keep class eu.electronicid.sdk.videoid.adhoc.model.FrameCaptureStart { *; }
 -keep class eu.electronicid.sdk.videoid.webrtc.model.* { *; }
 -keep class org.webrtc.**  { *; }
