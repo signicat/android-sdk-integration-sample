@@ -12,6 +12,7 @@ import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions
 import com.bumptech.glide.request.target.Target
 import eu.electronicid.sdk.base.ui.notification.customizable.CustomNotificationDocumentSelectionFragment
 import eu.electronicid.sdk.base.util.extension.dismissKeyBoard
+import eu.electronicid.sdk.domain.model.videoid.event.notification.DocumentItem
 import eu.electronicid.sdk.domain.model.videoid.event.notification.Item
 import eu.electronicid.sdk.test.ui.custom.adapter.MyCustomArrayAdapterSpinner
 import eu.electronicid.sdk.test.ui.custom.fragment.MyCustomCountriesDialogFragment
@@ -31,7 +32,7 @@ class MyCustomDocumentSelectionNotification : CustomNotificationDocumentSelectio
     }
 
 
-    private lateinit var documents: List<Item>
+    private lateinit var documents: List<DocumentItem>
 
     var idType: Int = -1
 

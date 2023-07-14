@@ -9,14 +9,14 @@ import android.widget.TextView
 import com.bumptech.glide.Glide
 import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions
 import eu.electronicid.sdk.base.R
-import eu.electronicid.sdk.domain.model.videoid.event.notification.Item
+import eu.electronicid.sdk.domain.model.videoid.event.notification.DocumentItem
 
 class MyCustomArrayAdapterSpinner(
     context: Context,
     private val resource: Int,
     private val dropDown: Int,
-    countries: List<Item>
-) : ArrayAdapter<Item>(context, resource, countries) {
+    countries: List<DocumentItem>
+) : ArrayAdapter<DocumentItem>(context, resource, countries) {
 
     private val mInflater: LayoutInflater = LayoutInflater.from(context)
 

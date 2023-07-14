@@ -5,12 +5,12 @@ plugins {
 }
 
 android {
-    compileSdkVersion 30
+    compileSdkVersion 33
 
     defaultConfig {
         applicationId "eu.electronicid.integration_sample"
         minSdkVersion 21
-        targetSdkVersion 30
+        targetSdkVersion 33
         versionCode 1
         versionName "1.0"
     }
@@ -55,7 +55,7 @@ dependencies {
     /**
      * SDK
      */
-    implementation 'eu.electronicid.android:sdk:1.0.14'
+    implementation 'eu.electronicid.android:sdk:1.0.23'
 
     /**
      * SDK-LITE

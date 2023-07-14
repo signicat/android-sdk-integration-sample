@@ -12,7 +12,8 @@
             android:roundIcon="@mipmap/ic_launcher_round"
             android:supportsRtl="true"
             android:theme="@style/Theme.AndroidSdkIntegrationSample">
-            <activity android:name=".sdk.MainActivity">
+            <activity android:name=".sdk.MainActivity"
+                android:exported="true">
                 <intent-filter>
                     <action android:name="android.intent.action.MAIN" />
 
