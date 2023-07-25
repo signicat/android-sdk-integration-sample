@@ -55,7 +55,7 @@ dependencies {
     /**
      * SDK
      */
-    implementation 'eu.electronicid.android:sdk:1.0.23'
+    implementation 'eu.electronicid.android:sdk:1.0.24'
 
     /**
      * SDK-LITE
