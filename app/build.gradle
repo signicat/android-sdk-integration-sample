@@ -6,7 +6,8 @@ plugins {
 
 android {
     compileSdkVersion 34
-
+    buildToolsVersion "34.0.0"
+    namespace = "eu.electronicid.integration_sample"
     defaultConfig {
         applicationId "eu.electronicid.integration_sample"
         minSdkVersion 21
@@ -27,8 +28,11 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_11
-        targetCompatibility JavaVersion.VERSION_11
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
     }
 /*
     kotlinOptions {
@@ -39,6 +43,7 @@ android {
 
     buildFeatures {
         viewBinding true
+        dataBinding true
     }
 
     dataBinding {
