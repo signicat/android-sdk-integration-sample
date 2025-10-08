@@ -22,7 +22,7 @@ const val REQUEST_CODE = 1
 
 class MainActivity : AppCompatActivity() {
 
-    private val endpoint = URL("https://api.signicat.dev/videoid/v2/")
+    private val endpoint = URL("https://etrust-gcp-dev.electronicid.eu/v2/")
     private val custom = false
 
     private var _binding: ActivityMainBinding? = null

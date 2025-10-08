@@ -83,9 +83,9 @@ class MyCustomCountriesDialogFragment : DialogFragment() {
                 FilterResults().apply {
                     val text = charSequence.toString()
                     countriesListFiltered = if (text.isEmpty()) countries else countries.filter {
-                        it.name.toLowerCase(
+                        it.name.lowercase(
                             Locale.ROOT
-                        ).contains(text.toLowerCase(Locale.ROOT))
+                        ).contains(text.lowercase(Locale.ROOT))
                     }
                     values = countriesListFiltered
                 }
